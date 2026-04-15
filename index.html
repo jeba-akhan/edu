@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Education Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="logo">
+        <img src="Images/logo (2).png" alt="Logo">
+    </div>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#faq">FAQ</a></li>
+    </ul>
+
+    <button class="btn">Join Now</button>
+</nav>
+
+</div>
+
+<!--  Banner -->
+<section class="banner">
+    
+    <div class="banner-text">
+        <h1>Learn From Experts</h1>
+        <p>Start your journey today</p>
+    </div>
+</section>
+
+<div class="container">
+
+<!--  Courses -->
+<section id="courses">
+    <h2>Our Courses</h2>
+    <div class="course-box">
+        <div class="course">Web Development</div>
+        <div class="course">Graphic Design</div>
+        <div class="course">Digital Marketing</div>
+    </div>
+</section>
+
+<!-- Gallery -->
+<section class="gallery">
+    <h2>Student / Workshop Gallery</h2>
+    <div class="gallery-box">
+        <img src="Images/j1.jpg">
+        <img src="img2.jpg">
+        <img src="img3.jpg">
+        <img src="img4.jpg">
+        <img src="img5.jpg">
+        <img src="img6.jpg">
+    </div>
+</section>
+
+<!-- About -->
+<section id="about">
+    <h2>About Us</h2>
+
+    <div class="staff">
+        <div class="staff-card">
+            <img src="staff1.jpg">
+            <p>John - Web Instructor</p>
+        </div>
+        <div class="staff-card">
+            <img src="staff2.jpg">
+            <p>Sarah - Designer</p>
+        </div>
+        <div class="staff-card">
+            <img src="staff3.jpg">
+            <p>Mike - Marketing Expert</p>
+        </div>
+    </div>
+
+    <p>We are a leading training institute providing quality education.</p>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name"><br>
+        <input type="email" placeholder="Email"><br>
+        <textarea placeholder="Message"></textarea><br>
+        <button type="submit">Send</button>
+    </form>
+
+    <div class="contact-info">
+        <p>Address: Dhaka, Bangladesh</p>
+        <p>Email: info@email.com</p>
+        <p>Phone: 0123456789</p>
+    </div>
+</section>
+
+<!--  FAQ -->
+<section id="faq">
+    <h2>FAQ</h2>
+
+    <div class="faq-item">
+        <button class="faq-question">What is this course?</button>
+        <div class="faq-answer">This is a professional training course.</div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">How to enroll?</button>
+        <div class="faq-answer">Click Join Now button.</div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">Is it online?</button>
+        <div class="faq-answer">Yes, fully online.</div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">Course duration?</button>
+        <div class="faq-answer">3 months.</div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">Certificate available?</button>
+        <div class="faq-answer">Yes, after completion.</div>
+    </div>
+
+</section>
+
+</div>
+
+<script>
+    const questions = document.querySelectorAll(".faq-question");
+
+    questions.forEach(q => {
+        q.addEventListener("click", () => {
+            const answer = q.nextElementSibling;
+            answer.classList.toggle("show");
+        });
+    });
+</script>
+
+</body>
+</html>
